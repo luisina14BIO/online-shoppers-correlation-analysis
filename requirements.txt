@@ -1,0 +1,16 @@
+# Python 3.11.16
+
+# Data manipulation
+pandas==3.0.6
+numpy==2.4.6
+
+# Statistical analysis
+scipy==1.17.1
+
+# Data visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Jupyter environment
+jupyterlab==4.6.4
+ipykernel==7.3.0
